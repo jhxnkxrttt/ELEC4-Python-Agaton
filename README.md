@@ -74,7 +74,7 @@ python set1/p4/p4_exceptions.py
 ---
 
 ### P5 – File System
-This code allows the user to make a math division, and can asks for a file name and displays its contents
+This program allows the user to add, search, display, and update the students information
 
 **Folder:** [P5 – File system](set2/p5/)
 

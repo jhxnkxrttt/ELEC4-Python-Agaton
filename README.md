@@ -72,3 +72,19 @@ python set1/p4/p4_exceptions.py
 ![P4 Screenshot](set1/p4/screenshot/p4_DivisionByZero.png)
 
 ---
+
+### P5 – File System
+This code allows the user to make a math division, and can asks for a file name and displays its contents
+
+**Folder:** [P5 – File system](set2/p5/)
+
+**How to run:**
+```bash
+python set2/p5/p5_file_system.py
+```
+
+**Screenshot:**
+
+![P5 Screenshot](set2/p5/screenshots/p5_display_all.png)
+
+---

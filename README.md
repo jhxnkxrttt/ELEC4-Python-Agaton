@@ -122,17 +122,17 @@ python set2/p7/p7_classes.py
 ---
 
 ### P8 – File System
-This program allows the user to add, search, display, and update the students information
+This project demonstrates Python Object-Oriented Programming concepts, particularly inheritance and polymorphism. It uses a parent class named Person and two child classes named Student and Teacher.
 
 **Folder:** [P8 – File system](set2/p8/)
 
 **How to run:**
 ```bash
-python set2/p8/p8_file_system.py
+python set2/p8_inheritance.py
 ```
 
 **Screenshot:**
 
-![P8 Screenshot](set2/p5/screenshots/p8_display_all.png)
+![P8 Screenshot](set2/p8/screenshots/p8_inheritance_output.png)
 
 ---

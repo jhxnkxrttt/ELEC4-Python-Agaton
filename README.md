@@ -92,7 +92,7 @@ python set2/p5/p5_file_system.py
 ### P6 – Recursion
 This program allows the user to add, search, display, and update the students information
 
-**Folder:** [P6 – File system](set2/p6/)
+**Folder:** [P6 – Recursion](set2/p6/)
 
 **How to run:**
 ```bash
@@ -117,7 +117,7 @@ python set2/p7/p7_classes.py
 
 **Screenshot:**
 
-![P7 Screenshot](set2/p5/screenshots/p7_student_output.png)
+![P7 Screenshot](set2/p7/screenshots/p7_student_output.png)
 
 ---
 

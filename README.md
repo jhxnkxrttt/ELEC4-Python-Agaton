@@ -105,19 +105,19 @@ python set2/p6/p6_recursion.py
 
 ---
 
-### P7 – File System
-This program allows the user to add, search, display, and update the students information
+### P7 – Classes
+This project is a simple Student Management System developed using Python Object-Oriented Programming (OOP). It demonstrates the use of classes, objects, methods, constructors, and access modifiers.
 
 **Folder:** [P7 – File system](set2/p7/)
 
 **How to run:**
 ```bash
-python set2/p/p7_file_system.py
+python set2/p7/p7_classes.py
 ```
 
 **Screenshot:**
 
-![P7 Screenshot](set2/p5/screenshots/p5_display_all.png)
+![P7 Screenshot](set2/p5/screenshots/p7_steudent_output.png)
 
 ---
 

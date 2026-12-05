@@ -72,3 +72,67 @@ python set1/p4/p4_exceptions.py
 ![P4 Screenshot](set1/p4/screenshot/p4_DivisionByZero.png)
 
 ---
+
+### P5 – File System
+This program allows the user to add, search, display, and update the students information
+
+**Folder:** [P5 – File system](set2/p5/)
+
+**How to run:**
+```bash
+python set2/p5/p5_file_system.py
+```
+
+**Screenshot:**
+
+![P5 Screenshot](set2/p5/screenshots/p5_display_all.png)
+
+---
+
+### P6 – Recursion
+This program allows the user to add, search, display, and update the students information
+
+**Folder:** [P6 – File system](set2/p6/)
+
+**How to run:**
+```bash
+python set2/p6/p6_recursion.py
+```
+
+**Screenshot:**
+
+![P6 Screenshot](set2/p6/screenshots/p6_search.png)
+
+---
+
+### P7 – Classes
+This project is a simple Student Management System developed using Python Object-Oriented Programming (OOP). It demonstrates the use of classes, objects, methods, constructors, and access modifiers.
+
+**Folder:** [P7 – File system](set2/p7/)
+
+**How to run:**
+```bash
+python set2/p7/p7_classes.py
+```
+
+**Screenshot:**
+
+![P7 Screenshot](set2/p5/screenshots/p7_steudent_output.png)
+
+---
+
+### P8 – File System
+This project demonstrates Python Object-Oriented Programming concepts, particularly inheritance and polymorphism. It uses a parent class named Person and two child classes named Student and Teacher.
+
+**Folder:** [P8 – File system](set2/p8/)
+
+**How to run:**
+```bash
+python set2/p8_inheritance.py
+```
+
+**Screenshot:**
+
+![P8 Screenshot](set2/p8/screenshots/p8_inheritance_output.png)
+
+---

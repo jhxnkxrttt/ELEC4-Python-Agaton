@@ -37,3 +37,36 @@ class Teacher(Person):
         print(f"Hello! I am Teacher {self.name}, {self.age} years old.")
         print(f"I teach {self.subject}.")
         print(f"My Employee ID is {self.employee_id}.")
+
+# Create objects
+person1 = Person("Juan Dela Cruz", 25)
+
+student1 = Student(
+    "Maria Santos", 20, "2026-001", "BS Information Technology"
+)
+
+teacher1 = Teacher(
+    "Pedro Garcia", 35, "Python Programming", "T-001"
+)
+
+# Store different objects in one list
+people = [person1, student1, teacher1]
+
+# Demonstrate Polymorphism
+print("===== PERSON INTRODUCTIONS =====")
+
+for person in people:
+    person.introduce()
+    print()
+
+
+
+
+
+# Explanation:
+# Inheritance is demonstrated because Student and Teacher inherit
+# the common attributes and methods from the Person parent class.
+# Polymorphism is demonstrated because different objects are stored
+# in one list and use the same introduce() method.
+# Each class provides its own version of the introduce() method,
+# producing different outputs depending on the object.

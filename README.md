@@ -72,3 +72,67 @@ python set1/p4/p4_exceptions.py
 ![P4 Screenshot](set1/p4/screenshot/p4_DivisionByZero.png)
 
 ---
+
+### P5 – File System
+This program allows the user to add, search, display, and update the students information
+
+**Folder:** [P5 – File system](set2/p5/)
+
+**How to run:**
+```bash
+python set2/p5/p5_file_system.py
+```
+
+**Screenshot:**
+
+![P5 Screenshot](set2/p5/screenshots/p5_display_all.png)
+
+---
+
+### P6 – Recursion
+This program allows the user to add, search, display, and update the students information
+
+**Folder:** [P6 – File system](set2/p6/)
+
+**How to run:**
+```bash
+python set2/p6/p6_recursion.py
+```
+
+**Screenshot:**
+
+![P6 Screenshot](set2/p6/screenshots/p6_search.png)
+
+---
+
+### P7 – File System
+This program allows the user to add, search, display, and update the students information
+
+**Folder:** [P7 – File system](set2/p7/)
+
+**How to run:**
+```bash
+python set2/p/p7_file_system.py
+```
+
+**Screenshot:**
+
+![P7 Screenshot](set2/p5/screenshots/p5_display_all.png)
+
+---
+
+### P8 – File System
+This program allows the user to add, search, display, and update the students information
+
+**Folder:** [P8 – File system](set2/p8/)
+
+**How to run:**
+```bash
+python set2/p8/p8_file_system.py
+```
+
+**Screenshot:**
+
+![P8 Screenshot](set2/p5/screenshots/p8_display_all.png)
+
+---

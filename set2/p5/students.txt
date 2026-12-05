@@ -1,0 +1,5 @@
+2026-1|jhon kurt|4 BSIT|90.0
+2026-2|martin padon|4 SBIT|80.0
+2026-3|khurt calicdan|4 BSIT|95.0
+2026-4|jsutine barlaan|4 BSIT|89.0
+2026-5|kerby cordero|4 BSIT|99.0
